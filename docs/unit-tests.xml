@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.ibsoft.astrocalculator.CalculationsTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T12:10:28.456Z" hostname="unx001" time="0.107">
+  <properties/>
+  <testcase name="allDefaultCalculatorsAreFiniteAndBilingual" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.056"/>
+  <testcase name="invalidInputsRejectedAcrossCatalog" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.008"/>
+  <testcase name="sensorAndDiagnosticsReferenceCases" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.002"/>
+  <testcase name="decimalCommaAndBinning" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.0"/>
+  <testcase name="ephemerisAndImageScale" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.03"/>
+  <testcase name="angleConversionsAndFov" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.001"/>
+  <testcase name="domainConstraints" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.004"/>
+  <testcase name="opticsReferenceCases" classname="org.ibsoft.astrocalculator.CalculationsTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

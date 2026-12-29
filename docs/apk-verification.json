@@ -1,0 +1,7 @@
+{
+  "no_internet_permission": true,
+  "non_debuggable": true,
+  "minimum_android_sdk": 26,
+  "emulator_release_install": "Success",
+  "xiaomi_install": "Not installed: device disconnected"
+}

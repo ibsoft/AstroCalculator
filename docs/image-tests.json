@@ -1,0 +1,13 @@
+{
+  "local_png_import": true,
+  "native_line_annotation": true,
+  "native_circle_annotation": true,
+  "native_earth_symbol": true,
+  "png_export_dimensions": [
+    1000,
+    1000
+  ],
+  "export_contains_measured_line": true,
+  "test_image": "Synthetic 1000-pixel square disk image, not an observation",
+  "measurement": "200 source pixels measured; exported label 110628.035 km with the default solar equipment scale"
+}

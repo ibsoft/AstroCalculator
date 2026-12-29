@@ -1,0 +1,10 @@
+{
+  "offline_home": true,
+  "save_setup": true,
+  "load_setup": true,
+  "setup_survives_restart": true,
+  "field_plot": true,
+  "offline_solar_ephemeris": true,
+  "greek_settings": true,
+  "greek_calculator": true
+}

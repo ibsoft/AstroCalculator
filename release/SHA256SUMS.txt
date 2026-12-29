@@ -1,0 +1,2 @@
+65c78963a9a53f1f42ba9262647d8ef5ccfe33f2962ef94302de1ad05dfe77a9  AstroCalculator-1.0.0-release.apk
+92a79a2ec849aa97b22490833e34be8d0f5b8c7d3a0913e6edf6f0bd4060612a  AstroCalculator-1.0.1-release.apk
